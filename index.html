@@ -1,0 +1,1298 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1Z84NZS7RW"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-1Z84NZS7RW', {
+        anonymize_ip: true
+      });
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+
+    <!-- ✅ Título SEO -->
+    <title>Kobert | Automatizá y escalá tu negocio de seguros</title>
+
+    <!-- ✅ Descripción SEO -->
+    <meta name="description" content="Kobert es la plataforma todo en uno para productores de seguros. Gestioná pólizas, automatizá tareas y aumentá tus ventas.">  
+    
+     <!-- ✅ Favicon -->
+    <link rel="icon" href="./assets/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+
+    <!-- ✅ Open Graph (para compartir en redes) -->
+    <meta property="og:title" content="Kobert" />
+    <meta property="og:description" content="Una solución poderosa para productores y brokers de seguros. Descubrí cómo Kobert puede transformar tu negocio." />
+    <meta property="og:image" content="https://kobertapp.com/imagen-social.png" />
+    <meta property="og:url" content="https://kobertapp.com" />
+
+    <!-- ✅ Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Kobert | Automatizá y escalá tu negocio de seguros" />
+    <meta name="twitter:description" content="Una solución poderosa para productores y brokers de seguros. Descubrí cómo Kobert puede transformar tu negocio." />
+    <meta name="twitter:image" content="https://kobertapp.com/og-image.jpg" />
+
+    <!-- ✅ Tipografía Tailwind & general -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- ✅ AOS Scroll Animations -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      .whatsapp-float {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        z-index: 50;
+      }
+    </style>
+    <style>
+      :root{
+        --kobert-navy:#002c55;
+        --kobert-rose:#e11d74; /* rosa premium (similar a pink-600 pero más elegante) */
+        --kobert-rose-hover:#db2777;
+        --kobert-bg:#f7f9fc;
+        --kobert-card:#ffffff;
+        --kobert-border:rgba(2,44,85,.12);
+      }
+    
+      .btn-primary{
+        background: var(--kobert-rose);
+        color:white;
+        border-radius:9999px;
+        padding:.85rem 1.5rem;
+        font-weight:600;
+        box-shadow:0 10px 30px rgba(225,29,116,.18);
+        transition:.2s ease;
+      }
+      .btn-primary:hover{ background: var(--kobert-rose-hover); transform: translateY(-1px); }
+    
+      .btn-secondary{
+        border:1px solid var(--kobert-border);
+        color:var(--kobert-navy);
+        border-radius:9999px;
+        padding:.85rem 1.5rem;
+        font-weight:600;
+        box-shadow:0 10px 30px rgba(2,44,85,.06);
+        transition:.2s ease;
+        background:white;
+      }
+      .btn-secondary:hover{ border-color: rgba(2,44,85,.25); transform: translateY(-1px); }
+    
+      .soft-glow{
+        background:
+          radial-gradient(800px 380px at 20% -10%, rgba(225,29,116,.10), transparent 55%),
+          radial-gradient(900px 420px at 80% 0%, rgba(2,44,85,.10), transparent 60%),
+          linear-gradient(to bottom, white, var(--kobert-bg));
+      }
+    
+      .orb{
+        position:absolute;
+        width:680px;
+        height:680px;
+        border-radius:9999px;
+        background: radial-gradient(circle at 30% 30%, rgba(225,29,116,.18), rgba(2,44,85,.10) 55%, rgba(2,44,85,0) 70%);
+        filter: blur(0px);
+        opacity:.9;
+      }
+    
+      .card{
+        background: var(--kobert-card);
+        border:1px solid var(--kobert-border);
+        border-radius: 1.25rem;
+        box-shadow: 0 18px 60px rgba(2,44,85,.08);
+      }
+    
+      .section-title{
+        color: var(--kobert-navy);
+      }
+    
+      .section-kicker{
+        letter-spacing:.12em;
+        text-transform:uppercase;
+        font-size:.75rem;
+        font-weight:700;
+        color: rgba(2,44,85,.60);
+      }
+    </style>   
+    <style>
+      /* ====== Formal Premium System ====== */
+      .section-premium {
+        background: #ffffff;
+      }
+      .section-premium-alt {
+        background: #f7f9fc; /* fondo institucional suave */
+      }
+    
+      /* Separador elegante entre secciones */
+      .divider-premium {
+        height: 1px;
+        width: 100%;
+        background: linear-gradient(
+          90deg,
+          rgba(2,44,85,0) 0%,
+          rgba(2,44,85,.18) 20%,
+          rgba(225,29,116,.12) 50%,
+          rgba(2,44,85,.18) 80%,
+          rgba(2,44,85,0) 100%
+        );
+      }
+    
+      /* Decoración sutil: borde superior */
+      .top-border-premium {
+        border-top: 1px solid rgba(2,44,85,.08);
+      }
+    
+      /* Imagen con marco premium (menos "mockup suelto") */
+      .media-frame {
+        border: 1px solid rgba(2,44,85,.12);
+        box-shadow: 0 18px 60px rgba(2,44,85,.10);
+        border-radius: 1.25rem;
+        background: white;
+        padding: 10px;
+      }
+    
+      /* Kicker más corporativo */
+      .kicker {
+        display: inline-flex;
+        align-items: center;
+        gap: .5rem;
+        font-size: .75rem;
+        font-weight: 800;
+        letter-spacing: .14em;
+        text-transform: uppercase;
+        color: rgba(2,44,85,.65);
+      }
+    </style>    
+  </head>
+
+  <body class="bg-white text-gray-900">
+    <!-- Header premium -->
+    <header class="sticky top-0 z-50">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 pt-4">
+        <div class="bg-white/80 backdrop-blur-xl border border-[rgba(2,44,85,.10)] shadow-[0_18px_60px_rgba(2,44,85,.08)] rounded-full px-6 py-3">
+          <div class="flex justify-between items-center">
+            <!-- LOGO -->
+            <div class="flex items-center space-x-3">
+              <img src="./logo-kobert.png" alt="Kobert Logo" class="h-[40px] w-auto" />
+            </div>
+
+            <!-- NAV desktop -->
+            <nav class="hidden md:flex gap-8 text-gray-800 text-sm md:text-base tracking-wide h-[50px] items-center">
+              <a href="#contacto" class="btn-primary text-sm">
+                Solicitar demo
+              </a>
+            </nav>
+
+            <!-- Botón hamburguesa -->
+            <button id="menu-btn" class="md:hidden text-gray-800 focus:outline-none relative w-10 h-10 rounded-full hover:bg-gray-100 transition flex items-center justify-center">
+              <span class="block absolute w-5 h-0.5 bg-current transform transition duration-300 origin-center" id="bar1"></span>
+              <span class="block absolute w-5 h-0.5 bg-current transform transition duration-300 origin-center" id="bar2"></span>
+              <span class="block absolute w-5 h-0.5 bg-current transform transition duration-300 origin-center" id="bar3"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Menú mobile (fuera del header) -->
+    <div id="mobile-menu" class="md:hidden hidden mt-3 bg-white rounded-xl shadow-lg p-4 space-y-3 text-center text-sm font-medium transition-all duration-300 ease-in-out transform opacity-0 scale-95">
+      <a href="#contacto" class="btn-primary block text-center text-sm">Solicitar demo</a>
+    </div>
+
+    <!-- Botón Flotante WhatsApp -->
+    <a href="https://wa.me/5491123456789?text=Hola%20Kobert%2C%20quiero%20una%20demo%20y%20info%20sobre%20planes%20B%C3%A1sico%20y%20Pro" target="_blank"
+      class="whatsapp-float bg-green-500 hover:bg-green-600 text-white px-4 py-3 rounded-full shadow-lg flex items-center gap-2 transition-all hover:scale-105">
+      <i data-lucide="message-circle" class="w-6 h-6"></i>
+      <span class="hidden md:inline text-sm font-semibold">Hablar por WhatsApp</span>
+    </a>
+
+    <!-- Hero estilo Slack -->
+    <section class="soft-glow pt-20 pb-32 px-4 md:px-6">
+      <div class="max-w-6xl mx-auto text-center">
+        <!-- TITULAR -->
+        <div data-aos="fade-up" data-aos-delay="200">
+        <h1 class="text-3xl md:text-6xl font-bold leading-tight text-[#002c55]">
+          Automatiza y escala <span class="text-pink-600">tu negocio de seguros</span>
+        </h1>
+        </div>
+
+        <!-- SUBTÍTULO -->
+        <p class="mt-4 text-base md:text-lg text-gray-700 font-medium max-w-2xl mx-auto">
+          Gestioná pólizas, cotizaciones, renovaciones y comisiones desde una sola plataforma diseñada para productores de seguros.
+        </p>
+
+        <!-- BOTONES CTA -->
+        <div class="mt-8 flex flex-col sm:flex-row justify-center items-center gap-4">
+          <a href="#contacto" class="btn-primary text-sm">
+            Solicitar demo
+          </a>
+          <a href="https://calendly.com/kobertapp/30min" class="btn-secondary text-sm">
+            Agendar asesoramiento sin costo
+          </a>
+        </div>
+
+        <!-- MARCAS / CLIENTES -->
+        <div class="mt-10 flex flex-wrap justify-center items-center gap-6 grayscale opacity-80 text-sm">
+          <img src="./assets/logo-allianz.png" alt="Allianz" class="h-8" />
+          <img src="./assets/logo-sancor.png" alt="Allianz" class="h-8" />
+          <img src="./assets/logo-rivadavia.png" alt="Allianz" class="h-8" />
+        </div>
+      </div>
+
+      <!-- IMAGEN FLOTE / MOCKUP -->
+      <div data-aos="fade-up" data-aos-delay="200">
+      <div class="mt-16 flex justify-center px-4">
+        <img src="./mockuppolizas.png" alt="Vista previa de Kobert" class="rounded-2xl shadow-xl w-full max-w-5xl max-h-[600px] object-contain" />
+      </div>
+      </div>
+    </section>
+
+    <!-- Trust Bar (credibilidad premium) -->
+    <section class="bg-white">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="card -mt-10 md:-mt-14 p-6 md:p-8 relative z-10">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            
+            <!-- Seguridad -->
+            <div class="flex gap-4 items-start">
+              <div class="w-11 h-11 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center">
+                <i data-lucide="shield-check" class="w-5 h-5 text-[#002c55]"></i>
+              </div>
+              <div>
+                <p class="font-extrabold text-[#002c55] leading-tight">Seguridad y control</p>
+                <p class="text-sm text-gray-600 mt-1">
+                  Acceso seguro, permisos por usuario y trazabilidad operativa para tu equipo.
+                </p>
+              </div>
+            </div>
+
+            <!-- Soporte -->
+            <div class="flex gap-4 items-start">
+              <div class="w-11 h-11 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center">
+                <i data-lucide="headset" class="w-5 h-5 text-[#002c55]"></i>
+              </div>
+              <div>
+                <p class="font-extrabold text-[#002c55] leading-tight">Soporte real</p>
+                <p class="text-sm text-gray-600 mt-1">
+                  Te acompañamos en el alta y la puesta en marcha. Respuesta rápida por canales directos.
+                </p>
+              </div>
+            </div>
+
+            <!-- Implementación -->
+            <div class="flex gap-4 items-start">
+              <div class="w-11 h-11 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center">
+                <i data-lucide="rocket" class="w-5 h-5 text-[#002c55]"></i>
+              </div>
+              <div>
+                <p class="font-extrabold text-[#002c55] leading-tight">Implementación simple</p>
+                <p class="text-sm text-gray-600 mt-1">
+                  Migración guiada desde Excel y configuración por etapas según tu volumen.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="divider-premium my-6"></div>
+
+          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <p class="text-sm text-gray-600">
+              <span class="font-semibold text-[#002c55]">Kobert</span> está diseñado para operación diaria: rápido, claro y profesional para vos y tus clientes.
+            </p>
+            <div class="flex gap-3">
+              <a href="#contacto" class="btn-primary text-sm">Solicitar demo</a>
+              <a href="#planes" class="btn-secondary text-sm">Ver planes</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de mensaje central + etiquetas con íconos -->
+    <div data-aos="fade-up" data-aos-delay="200">
+    <section class="bg-gradient-to-b from-[#f9f7fb] to-white text-center py-16 px-6">
+      <!-- TÍTULO PRINCIPAL -->
+      <h2 class="text-2xl sm:text-3xl md:text-5xl font-bold text-[#002c55] leading-tight max-w-4xl mx-auto mb-12">
+        Reúne a tus clientes, herramientas, equipo y canales de venta.
+      </h2>
+
+      <!-- ETIQUETAS CON ICONOS -->
+      <div class="flex flex-wrap justify-center gap-6 max-w-5xl mx-auto text-sm font-semibold text-gray-700">
+        <div class="flex items-center gap-2 justify-start sm:justify-center">
+          <i data-lucide="users" class="w-5 h-5 text-gray-700"></i>
+          GESTION DE CLIENTES
+        </div>
+        <div class="flex items-center gap-2 justify-start sm:justify-center">
+          <i data-lucide="file-text" class="w-5 h-5 text-gray-700"></i>
+          GESTION DE POLIZAS
+        </div>
+        <div class="flex items-center gap-2 justify-start sm:justify-center">
+          <i data-lucide="zap" class="w-5 h-5 text-gray-700"></i>
+          AUTOMATIZACIONES
+        </div>
+        <div class="flex items-center gap-2 justify-start sm:justify-center">
+          <i data-lucide="calculator" class="w-5 h-5 text-gray-700"></i>
+          COTIZADORES AUTOMÁTICOS
+        </div>
+        <div class="flex items-center gap-2 justify-start sm:justify-center">
+          <i data-lucide="pie-chart" class="w-5 h-5 text-gray-700"></i>
+          WHATSAPP Y MAIL AUTOMATIZADOS
+        </div>
+        <div class="flex items-center gap-2 justify-start sm:justify-center">
+          <i data-lucide="smartphone" class="w-5 h-5 text-blue-600"></i>
+          PANEL DE ASEGURADOS
+        </div>
+        <div class="flex items-center gap-2 justify-start sm:justify-center">
+          <i data-lucide="pie-chart" class="w-5 h-5 text-gray-700"></i>
+          VENTAS Y SEGUIMIENTOS
+        </div>
+      </div>
+    </section>
+    <div class="divider-premium"></div>
+    </div>
+
+    <!-- Sección 4: Colaboración -->
+    <section class="section-premium-alt pt-16 md:pt-24 pb-24 md:pb-32 px-6 top-border-premium">
+      <div
+        data-aos="fade-up"
+        data-aos-delay="200"
+        class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16"
+      >
+        <!-- Texto -->
+        <div class="w-full md:w-1/2">
+          <div class="kicker mb-4">
+            <div data-lucide="file-text" class="w-4 h-4"></div>
+            Colaboración
+          </div>
+
+          <h3 class="text-3xl md:text-4xl font-bold text-[#002c55] mb-4 leading-snug">
+            Conectá con tus clientes en el momento justo.
+          </h3>
+
+          <p class="text-gray-700 text-base leading-relaxed mb-6">
+            Kobert centraliza toda la comunicación con tus clientes. Enviá propuestas por WhatsApp, realizá seguimientos automáticos por email y visualizá todas las interacciones desde un solo lugar.
+          </p>
+
+          <ul class="text-sm text-gray-800 space-y-2 mb-8">
+            <li class="flex items-center">
+              <i data-lucide="message-circle-dashed" class="w-4 h-4 mr-2 text-pink-600"></i>
+              WhatsApp integrado para propuestas, renovaciones y siniestros
+            </li>
+            <li class="flex items-center">
+              <i data-lucide="mail" class="w-4 h-4 mr-2 text-pink-600"></i>
+              Correos automáticos programados
+            </li>
+            <li class="flex items-center">
+              <i data-lucide="bell-ring" class="w-4 h-4 mr-2 text-pink-600"></i>
+              Notificaciones para tu equipo
+            </li>
+            <li class="flex items-center">
+              <i data-lucide="arrow-down-up" class="w-4 h-4 mr-2 text-pink-600"></i>
+              Registro de interacciones y seguimiento visual
+            </li>
+          </ul>
+
+          <div class="mt-8 flex items-center">
+            <a href="#contacto" class="btn-primary text-sm inline-flex items-center justify-center">
+              Solicitar demo
+            </a>
+          </div>
+        </div>
+
+        <!-- Imagen -->
+        <div class="w-full md:w-1/2 flex justify-center md:justify-end">
+          <div class="media-frame max-w-full">
+            <img
+              src="./mockuppolizas.png"
+              alt="Comunicación con clientes en Kobert"
+              class="rounded-xl shadow-xl max-w-full"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="divider-premium"></div>
+
+    <!-- Sección 2: Administración de Proyectos -->
+    <section class="section-premium-alt py-24 md:py-32 px-6 top-border-premium">
+      <!-- Contenido principal -->
+      <div data-aos="fade-up" data-aos-delay="200">
+      <div class="relative z-10 max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
+        
+        <!-- Texto -->
+        <div class="w-full md:w-1/2">
+          <div class="kicker mb-4">
+            <div data-lucide="file-text" class="w-4 h-4"></div>
+            Administración de clientes
+          </div>
+
+          <h3 class="text-3xl md:text-4xl font-bold text-[#002c55] mb-4 leading-snug">
+            Cotizá, enviá y ganá clientes </br> más rápido.
+          </h3>
+
+          <p class="text-gray-700 text-base leading-relaxed mb-6">
+            Kobert te permite cotizar múltiples aseguradoras, armar propuestas en segundos y enviarlas por mail o WhatsApp con diseño profesional. Simplificá tu día y cerrá más ventas sin planillas ni edición manual.
+          </p>
+
+          <ul class="text-sm text-gray-800 space-y-2 mb-8">
+            <li class="flex items-center"><i data-lucide="calculator" class="w-4 h-4 mr-2 text-pink-600"></i> Cotizá desde cualquier dispositivo</li>
+            <li class="flex items-center"><i data-lucide="file-down" class="w-4 h-4 mr-2 text-pink-600"></i> Generación automática de propuestas en PDF</li>
+            <li class="flex items-center"><i data-lucide="send" class="w-4 h-4 mr-2 text-pink-600"></i> Envío directo por mail y WhatsApp</li>
+            <li class="flex items-center"><i data-lucide="layout-dashboard" class="w-4 h-4 mr-2 text-pink-600"></i> Seguimiento visual del estado de cada cotización</li>
+          </ul>
+
+          <!-- BOTONES CTA -->
+          <div class="mt-4">
+            <a href="#contacto" class="btn-primary text-sm">
+              Solicitar demo
+            </a>
+          </div>
+        </div>
+
+        <!-- Imagen -->
+        <div class="w-full md:w-1/2 flex justify-center">
+          <div class="media-frame max-w-full">
+            <img src="./mockuppolizas.png" alt="Simulación de proyectos" class="rounded-xl shadow-xl max-w-full">
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+    <div class="divider-premium"></div>
+
+    <!-- Sección CTA  -->
+    <section class="bg-[#002c55] text-white text-center py-20 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto">
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight mb-6">
+          Empieza con Kobert hoy.<br class="hidden md:block" />
+          <span class="underline decoration-blue-200 underline-offset-4">¡Sumate ahora!</span>
+        </h2>
+        <p class="text-base sm:text-lg font-medium mb-10">
+          Simplificá y automatizá tu negocio, brindá mejor servicio y aumentá tus ventas con Kobert.
+        </p>
+
+        <!-- Botones -->
+        <div class="mt-6">
+          <a href="#contacto" class="btn-primary text-sm">
+            Solicitar demo
+          </a>
+        </div>
+      </div>
+    </section>
+    <div class="divider-premium"></div>
+
+    <!-- Sección 3: Integraciones -->
+    <section class="section-premium py-24 md:py-32 px-6 top-border-premium">
+      <!-- Contenido principal -->
+      <div data-aos="fade-up" data-aos-delay="200">
+      <div class="relative z-10 max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
+        
+        <!-- Texto -->
+        <div class="w-full md:w-1/2">
+          <div class="kicker mb-4">
+            <div data-lucide="file-text" class="w-4 h-4"></div>
+            Automatizaciones
+          </div>
+
+          <h3 class="text-3xl md:text-4xl font-bold text-[#002c55] mb-4 leading-snug">
+            Menos tareas manuales. Más tiempo para vender.
+          </h3>
+
+          <p class="text-gray-700 text-base leading-relaxed mb-6">
+            Kobert automatiza procesos clave: recordatorios de vencimiento, seguimientos de propuestas, mails programados y generación de reportes. Vos elegís qué querés automatizar y el sistema se encarga.
+          </p>
+
+          <ul class="text-sm text-gray-800 space-y-2 mb-8">
+            <li class="flex items-center"><i data-lucide="calendar" class="w-4 h-4 mr-2 text-pink-600"></i> Avisos automáticos de vencimiento</li>
+            <li class="flex items-center"><i data-lucide="search" class="w-4 h-4 mr-2 text-pink-600"></i> Seguimiento de propuestas no respondidas</li>
+            <li class="flex items-center"><i data-lucide="refresh-ccw" class="w-4 h-4 mr-2 text-pink-600"></i> Recordatorios para tus clientes sin escribir manualmente</li>
+            <li class="flex items-center"><i data-lucide="file-down" class="w-4 h-4 mr-2 text-pink-600"></i> Tareas internas asignadas automáticamente</li>
+          </ul>
+
+          <!-- BOTONES CTA -->
+          <div class="mt-4">
+            <a href="#contacto" class="btn-primary text-sm">
+              Solicitar demo
+            </a>
+          </div>
+        </div>
+
+        <!-- Imagen -->
+        <div class="w-full md:w-1/2 flex justify-center">
+          <div class="media-frame max-w-full">
+            <img src="./mockuppolizas.png" alt="Integraciones Kobert" class="rounded-xl shadow-xl max-w-full">
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+    <div class="divider-premium"></div>
+
+    <!-- Contenido principal -->
+    
+    <!-- Sección 4: Colaboración -->
+    <section class="section-premium-alt pt-16 md:pt-24 pb-24 md:pb-32 px-6 top-border-premium">
+      <div class="relative z-10 max-w-7xl mx-auto">
+        <div data-aos="fade-up" data-aos-delay="200" class="flex flex-col md:flex-row items-center gap-12 md:gap-16">
+
+          <!-- Texto -->
+          <div class="w-full md:w-1/2">
+            <div class="kicker mb-4">
+              <div data-lucide="file-text" class="w-4 h-4"></div>
+              Colaboración
+            </div>
+
+            <h3 class="text-3xl md:text-4xl font-bold text-[#002c55] mb-4 leading-snug">
+              Conectá con tus clientes en el momento justo.
+            </h3>
+
+            <p class="text-gray-700 text-base leading-relaxed mb-6">
+              Kobert centraliza toda la comunicación con tus clientes. Enviá propuestas por WhatsApp, realizá seguimientos automáticos por email y visualizá todas las interacciones desde un solo lugar.
+            </p>
+
+            <ul class="text-sm text-gray-800 space-y-2 mb-8">
+              <li class="flex items-center">
+                <i data-lucide="message-circle-dashed" class="w-4 h-4 mr-2 text-pink-600"></i>
+                WhatsApp integrado para propuestas, renovaciones y siniestros
+              </li>
+              <li class="flex items-center">
+                <i data-lucide="mail" class="w-4 h-4 mr-2 text-pink-600"></i>
+                Correos automáticos programados
+              </li>
+              <li class="flex items-center">
+                <i data-lucide="bell-ring" class="w-4 h-4 mr-2 text-pink-600"></i>
+                Notificaciones para tu equipo
+              </li>
+              <li class="flex items-center">
+                <i data-lucide="arrow-down-up" class="w-4 h-4 mr-2 text-pink-600"></i>
+                Registro de interacciones y seguimiento visual
+              </li>
+            </ul>
+
+            <!-- CTA -->
+            <div class="mt-8 flex items-center">
+              <a href="#contacto" class="btn-primary text-sm inline-flex items-center justify-center">
+                Solicitar demo
+              </a>
+            </div>
+          </div>
+
+          <!-- Imagen -->
+          <div class="w-full md:w-1/2 flex justify-center md:justify-end">
+            <div class="media-frame max-w-full">
+              <img
+                src="./mockuppolizas.png"
+                alt="Comunicación con clientes en Kobert"
+                class="rounded-xl shadow-xl max-w-full"
+              />
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-premium"></div>
+
+    <!-- Trust Layer (antes de Planes) -->
+    <section class="section-premium py-12 px-6 top-border-premium">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+          
+          <!-- Item -->
+          <div class="card p-5 flex gap-4 items-start">
+            <div class="w-10 h-10 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center">
+              <i data-lucide="shield-check" class="w-5 h-5 text-[#002c55]"></i>
+            </div>
+            <div>
+              <p class="text-sm font-extrabold text-[#002c55]">Seguridad y acceso</p>
+              <p class="text-sm text-gray-600 mt-1">Acceso seguro, control de usuarios y trazabilidad.</p>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="card p-5 flex gap-4 items-start">
+            <div class="w-10 h-10 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center">
+              <i data-lucide="headset" class="w-5 h-5 text-[#002c55]"></i>
+            </div>
+            <div>
+              <p class="text-sm font-extrabold text-[#002c55]">Soporte humano</p>
+              <p class="text-sm text-gray-600 mt-1">Te acompañamos en la implementación y uso.</p>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="card p-5 flex gap-4 items-start">
+            <div class="w-10 h-10 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center">
+              <i data-lucide="sparkles" class="w-5 h-5 text-[#002c55]"></i>
+            </div>
+            <div>
+              <p class="text-sm font-extrabold text-[#002c55]">Onboarding guiado</p>
+              <p class="text-sm text-gray-600 mt-1">Te ayudamos a migrar y dejar todo listo.</p>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="card p-5 flex gap-4 items-start">
+            <div class="w-10 h-10 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center">
+              <i data-lucide="file-lock-2" class="w-5 h-5 text-[#002c55]"></i>
+            </div>
+            <div>
+              <p class="text-sm font-extrabold text-[#002c55]">Privacidad</p>
+              <p class="text-sm text-gray-600 mt-1">Políticas claras y manejo responsable de datos.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="mt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <p class="text-sm text-gray-500">
+            Activación asistida · Definimos juntos tu capacidad inicial y el camino de escalado.
+          </p>
+          <a href="#contacto" class="btn-secondary text-sm">
+            Hablar con un asesor
+          </a>
+        </div>
+      </div>
+    </section>
+    <div class="divider-premium"></div>
+
+    <!-- Sección Planes (Opción A: 2 planes + foco Pro + packs) -->
+    <section id="planes" class="py-20 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-[#002c55] mb-4">
+          Planes simples para empezar y escalar
+        </h2>
+        <p class="text-gray-600 max-w-3xl mx-auto mb-12">
+          Elegí tu base y expandí capacidad cuando lo necesites. Kobert crece con tu operación: pólizas, usuarios y módulos según tu volumen real.
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-10 items-stretch">
+          <!-- Plan Básico -->
+          <div class="card p-8 text-left flex flex-col">
+            <div class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-slate-50 text-slate-700 border border-slate-100 mb-4 w-fit">
+              Plan Básico
+            </div>
+
+            <h3 class="text-2xl font-extrabold text-[#002c55] mb-2">Orden y control para tu día a día</h3>
+            <p class="text-gray-600 mb-6">
+              Ideal si hoy trabajás con Excel y querés centralizar clientes y pólizas con un proceso prolijo y profesional.
+            </p>
+
+            <ul class="space-y-3 text-sm text-gray-800 mb-8">
+              <li class="flex gap-2"><span class="mt-[2px]">✅</span> Gestión de clientes y pólizas</li>
+              <li class="flex gap-2"><span class="mt-[2px]">✅</span> Alertas básicas de vencimientos (mail)</li>
+              <li class="flex gap-2"><span class="mt-[2px]">✅</span> Búsqueda rápida y orden por estados</li>
+              <li class="flex gap-2"><span class="mt-[2px]">✅</span> Acceso seguro y app web responsive</li>
+            </ul>
+
+            <!-- Packs (sin checkout) -->
+            <div class="bg-white rounded-2xl border border-[rgba(2,44,85,.12)] p-5 mb-8">
+              <p class="text-sm font-extrabold text-[#002c55] mb-2">Escalá por capacidad</p>
+              <p class="text-sm text-gray-600 mb-4">
+                Sumá packs cuando aumente tu volumen. Pagás por lo que usás, sin migraciones complejas.
+              </p>
+              <div class="flex flex-col gap-2 text-sm">
+                <div class="flex items-start gap-2">
+                  <span class="mt-[2px]">➕</span>
+                  <span><strong>+500 pólizas</strong> — $49.000</span>
+                </div>
+                <div class="flex items-start gap-2 text-gray-500">
+                  <span class="mt-[2px]">➕</span>
+                  <span><strong>Packs de usuarios</strong> — disponible según necesidad</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-auto">
+              <p class="text-sm text-gray-500">Desde</p>
+              <p class="text-3xl font-extrabold text-[#002c55] tracking-tight">
+                $189.000 <span class="text-sm font-semibold text-gray-500">/ mes</span>
+              </p>
+              <p class="text-xs text-gray-500 mt-2">
+                Activación asistida · Te ayudamos a definir capacidad inicial
+              </p>
+
+              <a href="#contacto" class="btn-primary inline-block mt-6 text-center w-full">
+                Solicitar demo
+              </a>
+
+              <a href="#ver-todas" class="block mt-4 text-sm text-[#002c55] hover:underline">
+                Ver comparativa completa
+              </a>
+            </div>
+          </div>
+
+          <!-- Plan Pro (Destacado) -->
+          <div class="card p-8 text-left flex flex-col border-2 border-pink-100 relative">
+            <div class="absolute -top-3 left-6">
+              <div class="inline-flex items-center px-3 py-1 rounded-full text-xs font-extrabold bg-pink-600 text-white shadow">
+                Recomendado
+              </div>
+            </div>
+
+            <div class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-pink-50 text-pink-700 border border-pink-100 mb-4 w-fit mt-2">
+              Plan Pro
+            </div>
+
+            <h3 class="text-2xl font-extrabold text-[#002c55] mb-2">Para escalar ventas y automatizar</h3>
+            <p class="text-gray-600 mb-6">
+              Para productores y estudios que quieren acelerar cotizaciones, renovaciones y seguimiento, con automatización real y mejor control del negocio.
+            </p>
+
+            <ul class="space-y-3 text-sm text-gray-800 mb-8">
+              <li class="flex gap-2"><span class="mt-[2px]">✅</span> Todo lo del Básico</li>
+              <li class="flex gap-2"><span class="mt-[2px]">✅</span> Cotizaciones y propuestas más ágiles (PDF/WhatsApp)</li>
+              <li class="flex gap-2"><span class="mt-[2px]">✅</span> Automatizaciones y seguimientos</li>
+              <li class="flex gap-2"><span class="mt-[2px]">✅</span> Panel de métricas y visión del negocio</li>
+            </ul>
+
+            <!-- Packs (sin checkout) -->
+            <div class="bg-white rounded-2xl border border-[rgba(2,44,85,.12)] p-5 mb-8">
+              <p class="text-sm font-extrabold text-[#002c55] mb-2">Escalá por capacidad</p>
+              <p class="text-sm text-gray-600 mb-4">
+                Sumá packs cuando aumente tu volumen. Pagás por lo que usás, sin migraciones complejas.
+              </p>
+              <div class="flex flex-col gap-2 text-sm">
+                <div class="flex items-start gap-2">
+                  <span class="mt-[2px]">➕</span>
+                  <span><strong>+500 pólizas</strong> — $49.000</span>
+                </div>
+                <div class="flex items-start gap-2 text-gray-500">
+                  <span class="mt-[2px]">➕</span>
+                  <span><strong>Packs de usuarios</strong> — disponible según necesidad</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-auto">
+              <p class="text-sm text-gray-500">Desde</p>
+              <p class="text-3xl font-extrabold text-[#002c55] tracking-tight">
+                $249.000 <span class="text-sm font-semibold text-gray-500">/ mes</span>
+              </p>
+              <p class="text-xs text-gray-500 mt-2">
+                Activación asistida · Orientado a crecimiento · La mayoría elige Pro
+              </p>
+
+              <a href="#contacto" class="btn-primary inline-block mt-6 text-center w-full">
+                Solicitar demo
+              </a>
+
+              <a href="#ver-todas" class="block mt-4 text-sm text-pink-700 hover:underline">
+                Ver comparativa completa
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-xs text-gray-500 mt-10 max-w-3xl mx-auto">
+          * Los cupos y packs se ajustan según tu operación. En la demo definimos el punto de partida ideal y el camino de escalado.
+        </p>
+      </div>
+    </section>
+
+    <!-- Sección Comparativa de Funcionalidades (2 planes) -->
+<section id="ver-todas" class="py-20 bg-white">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold text-gray-800 mb-4">Comparativa de Planes y Funcionalidades</h2>
+    <p class="text-gray-600 mb-10 max-w-3xl mx-auto">
+      Dos planes claros. Escalás con packs cuando tu operación crece.
+    </p>
+
+    <div class="overflow-x-auto">
+      <table class="min-w-full bg-white border border-[rgba(2,44,85,.12)] rounded-2xl overflow-hidden shadow-[0_18px_60px_rgba(2,44,85,.06)]">
+        <thead class="bg-slate-50">
+          <tr>
+            <th class="py-4 px-6 text-left text-sm font-semibold text-gray-700">Características</th>
+            <th class="py-4 px-6 text-center text-sm font-semibold text-gray-700">Kobert Básico</th>
+            <th class="py-4 px-6 text-center text-sm font-semibold text-gray-700">
+              Kobert Pro
+              <span class="ml-2 inline-flex items-center px-2 py-0.5 rounded-full text-xs font-bold bg-pink-50 text-pink-700 border border-pink-100">
+                Recomendado
+              </span>
+            </th>
+          </tr>
+        </thead>
+
+        <tbody class="text-sm">
+          <tr class="border-t border-gray-100">
+            <td class="py-3 px-6 text-left">Gestión de clientes y pólizas</td>
+            <td class="py-3 px-6 text-center">✅</td>
+            <td class="py-3 px-6 text-center">✅</td>
+          </tr>
+
+          <tr class="border-t border-gray-100">
+            <td class="py-3 px-6 text-left">App web responsive</td>
+            <td class="py-3 px-6 text-center">✅</td>
+            <td class="py-3 px-6 text-center">✅</td>
+          </tr>
+
+          <tr class="border-t border-gray-100">
+            <td class="py-3 px-6 text-left">Alertas de vencimiento</td>
+            <td class="py-3 px-6 text-center">✅ Solo mail</td>
+            <td class="py-3 px-6 text-center">✅ Mail + WhatsApp</td>
+          </tr>
+
+          <tr class="border-t border-gray-100">
+            <td class="py-3 px-6 text-left">Cotizaciones y propuestas</td>
+            <td class="py-3 px-6 text-center">✅ Básicas</td>
+            <td class="py-3 px-6 text-center">✅ Avanzadas (PDF + WhatsApp)</td>
+          </tr>
+
+          <tr class="border-t border-gray-100">
+            <td class="py-3 px-6 text-left">Seguimiento comercial</td>
+            <td class="py-3 px-6 text-center">—</td>
+            <td class="py-3 px-6 text-center">✅</td>
+          </tr>
+
+          <tr class="border-t border-gray-100">
+            <td class="py-3 px-6 text-left">Automatizaciones</td>
+            <td class="py-3 px-6 text-center">✅ Básicas</td>
+            <td class="py-3 px-6 text-center">✅ Avanzadas</td>
+          </tr>
+
+          <tr class="border-t border-gray-100">
+            <td class="py-3 px-6 text-left">Panel de estadísticas (producción/comisiones/clientes)</td>
+            <td class="py-3 px-6 text-center">—</td>
+            <td class="py-3 px-6 text-center">✅</td>
+          </tr>
+
+          <tr class="border-t border-gray-100">
+            <td class="py-3 px-6 text-left">CRM (leads, contactos y seguimiento)</td>
+            <td class="py-3 px-6 text-center">—</td>
+            <td class="py-3 px-6 text-center">✅</td>
+          </tr>
+
+          <tr class="border-t border-gray-100">
+            <td class="py-3 px-6 text-left">Gestión de equipo (usuarios)</td>
+            <td class="py-3 px-6 text-center">—</td>
+            <td class="py-3 px-6 text-center">✅</td>
+          </tr>
+
+          <tr class="border-t border-gray-100">
+            <td class="py-3 px-6 text-left">Integración con aseguradoras (API / Excel)</td>
+            <td class="py-3 px-6 text-center">—</td>
+            <td class="py-3 px-6 text-center">✅</td>
+          </tr>
+
+          <tr class="border-t border-gray-100">
+            <td class="py-3 px-6 text-left">Contratación online (flujo por cliente)</td>
+            <td class="py-3 px-6 text-center">—</td>
+            <td class="py-3 px-6 text-center">✅</td>
+          </tr>
+
+          <tr class="border-t border-gray-100">
+            <td class="py-3 px-6 text-left">Soporte</td>
+            <td class="py-3 px-6 text-center">✅ Vía mail</td>
+            <td class="py-3 px-6 text-center">✅ WhatsApp / Chat</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Packs (fuera de los planes) -->
+    <div class="mt-10 card p-8 text-left">
+      <h3 class="text-xl font-extrabold text-[#002c55] mb-2">Packs de capacidad (para ambos planes)</h3>
+      <p class="text-gray-600 mb-5">
+        Si tu operación crece, sumás capacidad cuando lo necesites. Los packs no son un plan: son ampliaciones de cupo.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+        <div class="flex items-start gap-2">
+          <span class="mt-[2px]">➕</span>
+          <div>
+            <p class="font-semibold text-gray-800">Pack de pólizas</p>
+            <p class="text-gray-600">+500 pólizas — <span class="font-semibold">$49.000</span></p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-2">
+          <span class="mt-[2px]">➕</span>
+          <div>
+            <p class="font-semibold text-gray-800">Pack de usuarios</p>
+            <p class="text-gray-600">Sumá usuarios según tu equipo (se define en la demo)</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-6">
+        <a href="#contacto" class="btn-primary inline-block text-center">
+          Solicitar demo y definir mi capacidad
+        </a>
+      </div>
+
+      <p class="text-xs text-gray-500 mt-4">
+        * Los cupos iniciales y packs se ajustan según tu operación. En la demo definimos el punto de partida ideal.
+      </p>
+    </div>
+  </div>
+</section>
+
+    <!-- Sección de estadísticas con fondo violeta -->
+    <section class="relative bg-[#3d0f58] text-white py-24 px-4 sm:px-6">
+      <!-- Curva decorativa superior -->
+      <div class="absolute top-0 left-0 w-full overflow-hidden leading-[0] rotate-180 z-0">
+        <svg class="relative block w-full h-20" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" viewBox="0 0 1440 320">
+          <path fill="#ffffff" d="M0,96L60,112C120,128,240,160,360,186.7C480,213,600,235,720,229.3C840,224,960,192,1080,160C1200,128,1320,96,1380,80L1440,64L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z"></path>
+        </svg>
+      </div>
+
+      <!-- Contenido -->
+      <div class="relative z-10 max-w-5xl mx-auto text-center">
+        <h2 class="text-3xl md:text-4xl font-bold mb-12">
+          Nuestro objetivo es impulsar el crecimiento </br>de productores y brokers.
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-12">
+          <!-- Estadística 1 -->
+          <div>
+            <p class="text-pink-400 text-4xl font-extrabold mb-2">89%</p>
+            <p class="text-sm text-white">de usuarios afirman que Kobert<br>les ayuda a estar más conectados</p>
+          </div>
+
+          <!-- Estadística 2 -->
+          <div>
+            <p class="text-pink-400 text-4xl font-extrabold mb-2">42</p>
+            <p class="text-sm text-white">Cantidad promedio de procesos<br>automatizados por cada productor</p>
+          </div>
+
+          <!-- Estadística 3 -->
+          <div>
+            <p class="text-pink-400 text-4xl font-extrabold mb-2">86%</p>
+            <p class="text-sm text-white">afirma que Kobert les ayuda a colaborar<br>de forma más eficiente</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="divider-premium"></div>
+
+    <!-- Sección de Testimonios -->
+    
+    <section class="bg-white py-24 px-4 sm:px-6">
+      <div class="max-w-6xl mx-auto text-center">
+        <div data-aos="fade-up" data-aos-delay="200">
+        <h2 class="text-3xl md:text-4xl font-bold text-[#002c55] mb-14 leading-snug">
+          Que dicen quienes <br class="hidden md:inline" /> eligen Kobert todos los días
+        </h2>
+        </div>
+
+        <div data-aos="fade-up" data-aos-delay="200">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Testimonio -->
+          <div class="bg-gray-50 rounded-2xl p-6 shadow-lg text-left flex flex-col h-full">
+            <svg class="w-6 h-6 text-pink-600 mb-4" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M7.17 6.17A7 7 0 0 1 14 13h-4a3 3 0 1 0-3 3v2a5 5 0 0 1 0-10h.17zm10 0A7 7 0 0 1 24 13h-4a3 3 0 1 0-3 3v2a5 5 0 0 1 0-10h.17z" />
+            </svg>
+            <div class="flex gap-1 text-yellow-400 mb-3">
+              <i data-lucide="star" class="w-4 h-4"></i>
+              <i data-lucide="star" class="w-4 h-4"></i>
+              <i data-lucide="star" class="w-4 h-4"></i>
+              <i data-lucide="star" class="w-4 h-4"></i>
+              <i data-lucide="star" class="w-4 h-4"></i>
+            </div>
+            <p class="text-gray-700 mb-6">
+              Desde que implementamos Kobert, automatizamos tareas que antes llevaban horas. Ahora tenemos más tiempo para enfocarnos en vender.
+            </p>
+            <div class="flex items-center gap-4 mt-auto">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Usuario 1" class="w-10 h-10 rounded-full" />
+              <div>
+                <p class="font-semibold text-sm text-gray-800">Martín Ríos</p>
+                <p class="text-xs text-gray-500">Productor de Seguros - Mendoza</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonio -->
+          <div class="bg-gray-50 rounded-2xl p-6 shadow-lg text-left flex flex-col h-full">
+            <svg class="w-6 h-6 text-pink-600 mb-4" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M7.17 6.17A7 7 0 0 1 14 13h-4a3 3 0 1 0-3 3v2a5 5 0 0 1 0-10h.17zm10 0A7 7 0 0 1 24 13h-4a3 3 0 1 0-3 3v2a5 5 0 0 1 0-10h.17z" />
+            </svg>
+            <div class="flex gap-1 text-yellow-400 mb-3">
+              <i data-lucide="star" class="w-4 h-4"></i>
+              <i data-lucide="star" class="w-4 h-4"></i>
+              <i data-lucide="star" class="w-4 h-4"></i>
+              <i data-lucide="star" class="w-4 h-4"></i>
+              <i data-lucide="star" class="w-4 h-4"></i>
+            </div>
+            <p class="text-gray-700 mb-6">
+              Nos permite cotizar desde cualquier lugar, enviar propuestas por WhatsApp y dar seguimiento a nuestros clientes en tiempo real.
+            </p>
+            <div class="flex items-center gap-4 mt-auto">
+              <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Usuario 2" class="w-10 h-10 rounded-full" />
+              <div>
+                <p class="font-semibold text-sm text-gray-800">Lucía Fernández</p>
+                <p class="text-xs text-gray-500">Broker independiente - Buenos Aires</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonio -->
+          <div class="bg-gray-50 rounded-2xl p-6 shadow-lg text-left flex flex-col h-full">
+            <svg class="w-6 h-6 text-pink-600 mb-4" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M7.17 6.17A7 7 0 0 1 14 13h-4a3 3 0 1 0-3 3v2a5 5 0 0 1 0-10h.17zm10 0A7 7 0 0 1 24 13h-4a3 3 0 1 0-3 3v2a5 5 0 0 1 0-10h.17z" />
+            </svg>
+            <div class="flex gap-1 text-yellow-400 mb-3">
+              <i data-lucide="star" class="w-4 h-4"></i>
+              <i data-lucide="star" class="w-4 h-4"></i>
+              <i data-lucide="star" class="w-4 h-4"></i>
+              <i data-lucide="star" class="w-4 h-4"></i>
+              <i data-lucide="star" class="w-4 h-4"></i>
+            </div>
+            <p class="text-gray-700 mb-6">
+              El panel es súper intuitivo, logramos organizar nuestro equipo de ventas, y el soporte de Kobert es excelente.
+            </p>
+            <div class="flex items-center gap-4 mt-auto">
+              <img src="https://randomuser.me/api/portraits/men/85.jpg" alt="Usuario 3" class="w-10 h-10 rounded-full" />
+              <div>
+                <p class="font-semibold text-sm text-gray-800">Javier Méndez</p>
+                <p class="text-xs text-gray-500">Estudio integral - Rosario</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+    <div class="divider-premium"></div>
+
+    <!-- Sección CTA Final -->
+    <section class="bg-pink-600 text-white text-center py-24 px-4 sm:px-6">
+      <div class="max-w-4xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold leading-tight mb-5">
+          Miles de pólizas gestionadas con menos esfuerzo.<br class="hidden md:inline" />
+          <span class="underline decoration-white/40 underline-offset-4">Sumate ahora.</span>
+        </h2>
+        
+        <p class="text-lg font-medium mb-10">
+          Automatizá tu negocio, brindá mejor servicio y aumentá tus ventas con Kobert.
+        </p>
+
+        <!-- Botones -->
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <a href="#contacto" class="bg-white text-pink-600 font-semibold text-sm px-8 py-4 rounded-full shadow-md hover:bg-gray-100 transition">
+            Solicitar demo
+          </a>
+          <a href="https://calendly.com/kobertapp/30min" class="border border-white text-white font-semibold text-sm px-8 py-4 rounded-full hover:bg-white/10 transition">
+            Agendar asesoramiento sin costo
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-premium"></div>
+
+    <!-- FORMULARIO DE CONTACTO PROFESIONAL -->
+    <section id="contacto" class="bg-gray-50 py-24 px-4 sm:px-6">
+      <div class="max-w-3xl mx-auto text-center">
+        <h2 class="text-3xl md:text-4xl font-bold text-[#002c55] mb-4">
+          Solicitá una demo personalizada de Kobert
+        </h2>
+        <p class="text-gray-600 text-base mb-10">
+          Completá el formulario y te mostramos en una demo cómo Kobert se adapta a tu forma de trabajar como productor o broker de seguros.
+        </p>
+     <!-- Confirmación post-submit (Opción A) -->
+      <div id="demo-success" class="hidden text-left card p-6 sm:p-8">
+        <div class="flex items-start gap-4">
+          <div class="mt-1">
+            <div class="w-10 h-10 rounded-full bg-green-50 flex items-center justify-center border border-green-100">
+              <i data-lucide="check-circle-2" class="w-6 h-6 text-green-600"></i>
+            </div>
+          </div>
+          <div>
+            <h3 class="text-xl font-extrabold text-[#002c55] mb-2">Solicitud recibida</h3>
+            <p class="text-gray-700 leading-relaxed">
+              Gracias por tu interés en Kobert. En el próximo paso vas a poder elegir el día y horario para tu demo personalizada,
+              donde te mostraremos cómo automatizar y ordenar tu negocio de seguros.
+            </p>
+
+            <div class="mt-5 flex flex-col sm:flex-row gap-3 items-start sm:items-center">
+              <a id="demo-calendly-btn" href="https://calendly.com/kobertapp/30min" target="_blank" class="btn-primary">
+                Agendar demo ahora
+              </a>
+              <p class="text-sm text-gray-500">
+                ⏱ Duración aproximada: 20–30 min · 🎯 Adaptada a tu operación
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>   
+        <form id="demo-form" onsubmit="return false;" class="space-y-6 text-left bg-white p-6 sm:p-8 rounded-2xl shadow-xl border border-gray-100">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label for="nombre" class="block text-sm font-medium text-gray-700 mb-1">Nombre completo</label>
+              <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                placeholder="Ej: Juan Pérez"
+                required
+                class="w-full rounded-lg border border-gray-300 p-3 focus:ring-2 focus:ring-pink-500 focus:outline-none transition"
+              />
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Ej: juan@email.com"
+                required
+                class="w-full rounded-lg border border-gray-300 p-3 focus:ring-2 focus:ring-pink-500 focus:outline-none transition"
+              />
+            </div>
+          </div>
+        
+          <div>
+            <label for="telefono" class="block text-sm font-medium text-gray-700 mb-1">Teléfono</label>
+            <input
+              type="tel"
+              id="telefono"
+              name="telefono"
+              placeholder="Ej: +54 11 2345 6789"
+              class="w-full rounded-lg border border-gray-300 p-3 focus:ring-2 focus:ring-pink-500 focus:outline-none transition"
+            />
+          </div>
+        
+          <div class="text-center">
+            <button type="submit" class="btn-primary w-full">
+              Solicitar demo
+            </button>
+          </div>
+        </form>    
+      </div>
+    </section>
+    <div class="divider-premium"></div>
+
+    <!-- Footer -->
+    <footer class="bg-[#002c55] text-white py-16 px-6">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+
+        <!-- Logo y frase -->
+        <div class="flex flex-col items-start">
+          <img src="./logo-kobert1.png" alt="Kobert Logo" class="h-12 mb-4" />
+          <p class="text-sm opacity-80">
+            "Kobert. El futuro de los seguros es ahora".
+          </p>
+        </div>
+
+        <!-- Navegación -->
+        <div class="flex flex-col gap-3 text-sm">
+          <a href="#contacto" class="hover:text-pink-400 transition">Contacto</a>
+          <a href="#faq" class="hover:text-pink-400 transition">Preguntas frecuentes</a>
+          <a href="./politica-de-privacidad.html" target="_blank" class="hover:underline">Política de privacidad</a>
+          <a href="./terminos-y-condiciones.html" target="_blank" class="hover:underline">Terminos y Condiciones</a>
+        </div>
+
+        <!-- Créditos -->
+        <div class="text-sm text-gray-400 md:text-right md:mt-0 mt-6">
+          &copy; <span id="anio-actual"></span> Kobert. Todos los derechos reservados.
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Inserta el año actual automáticamente
+      document.getElementById('anio-actual').textContent = new Date().getFullYear();
+    </script>
+
+    <!-- Script para toggle mobile menu -->
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const bar1 = document.getElementById("bar1");
+      const bar2 = document.getElementById("bar2");
+      const bar3 = document.getElementById("bar3");
+    
+      let menuOpen = false;
+    
+      menuBtn.addEventListener("click", () => {
+        menuOpen = !menuOpen;
+    
+        // Animación del ícono
+        bar1.classList.toggle("rotate-45");
+        bar1.classList.toggle("translate-y-[10px]");
+        bar3.classList.toggle("-rotate-45");
+        bar3.classList.toggle("-translate-y-[10px]");
+        bar2.classList.toggle("opacity-0");
+    
+        // Animación del menú
+        if (menuOpen) {
+          mobileMenu.classList.remove("hidden");
+          setTimeout(() => {
+            mobileMenu.classList.remove("opacity-0", "scale-95");
+            mobileMenu.classList.add("opacity-100", "scale-100");
+          }, 10);
+        } else {
+          mobileMenu.classList.remove("opacity-100", "scale-100");
+          mobileMenu.classList.add("opacity-0", "scale-95");
+          setTimeout(() => {
+            mobileMenu.classList.add("hidden");
+          }, 300); // esperar a que termine la animación
+        }
+      });
+    </script>
+
+
+    <!-- Activar íconos Lucide -->
+    <script>AOS.init();</script>
+    <script>
+      lucide.createIcons();
+    </script>
+    
+    <script>
+    document.querySelectorAll('a.btn-suscribir').forEach(a => {
+      a.addEventListener('click', () => {
+        a.textContent = 'Abriendo Mercado Pago...';
+        a.style.opacity = '0.7';
+        a.style.pointerEvents = 'none';
+      });
+    });
+  </script>
+
+  <script>
+    (function () {
+      const form = document.getElementById('demo-form');
+      const success = document.getElementById('demo-success');
+
+      if (!form || !success) return;
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        // 1) Ocultar form / mostrar confirmación
+        form.classList.add('hidden');
+        success.classList.remove('hidden');
+
+        // 2) Scroll suave al mensaje
+        success.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+        // 3) (Opcional) auto-redirigir a Calendly
+        // setTimeout(() => {
+        //   window.open('https://calendly.com/kobertapp/30min', '_blank');
+        // }, 1200);
+      });
+    })();
+  </script>
+
+  </body>
+</html>
